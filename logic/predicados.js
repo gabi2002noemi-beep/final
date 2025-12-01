@@ -1,0 +1,1 @@
+export const tareaPendiente=t=>t.estado==="pendiente"; export const esAltaPrioridad=t=>t.dificultad==="alta"; export const estaRelacionada=(t,id)=>t.relacionadaCon===id; export const estaVencida=t=>new Date(t.fechaVencimiento)<new Date()&&t.estado!=="completada";

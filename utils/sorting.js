@@ -1,0 +1,1 @@
+export const ordenarPor = (prop) => (lista) => [...lista].sort((a,b)=>a[prop]>b[prop]?1:-1);

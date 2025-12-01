@@ -1,0 +1,1 @@
+import {GestorTareas} from "./models/GestorTareas.js"; const g=new GestorTareas(); g.agregarTarea("Ejemplo","alta","2025-01-10"); console.log(g.obtenerEstadisticas());
